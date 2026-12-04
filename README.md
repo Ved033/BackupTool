@@ -35,5 +35,12 @@ a.exe
 Unlock Your Phone Choose Backup My Data.
 7. Optional: Turn Off the USB Debugging in your Phone For your Safety. If you Regularly uses USB for other Purposes.
 
+## Images
+You can see some of images in the images folder for your easy reference attatching here one.
+<img width="639" height="564" alt="output1" src="https://github.com/user-attachments/assets/93a280c2-9b0c-4d17-90c5-d07a6a453707" />
+
 ### Limitations
 Some of the application dont support the adb backup due to newer SDKs level and Google Android Privacy Policies.
+
+#### Idea
+Useful in Extracting out your mcpe Worlds from this application.
