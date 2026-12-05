@@ -44,3 +44,9 @@ Some of the application dont support the adb backup due to newer SDKs level and 
 
 #### Idea
 Useful in Extracting out your mcpe Worlds from this application.
+
+## Invite
+1. Contributors are invited to convert the application in the GUI interactive way(by PyQt, Cpp or else).
+2. To make it working for more vast
+3. Can have a feature extract MCPE world in the .mcworld format that's easy and good to approach
+4. You are free to make this more better! Thanks.
