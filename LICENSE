@@ -1,38 +1,32 @@
-# Non-Commercial Software License
+NON-COMMERCIAL SOFTWARE LICENSE
 
-**Copyright (c) 2026 Ved Kumar Singh**
+Copyright (c) 2026 Ved Kumar Singh
 
-## 1. Permissions
+1. PERMISSIONS
 
 Permission is granted to anyone to:
-
 - View and download this software.
 - Use the software for personal, educational and research purposes.
 - Modify the source code.
 - Contribute improvements, bug fixes and additional features.
 - Share modified versions for non-commercial purposes.
-
-## 2. Restrictions
+2. RESTRICTIONS
 
 Without prior written permission from the original copyright holder, you may NOT:
-
 - Sell this software or modified versions of it.
 - Use this software for commercial purposes.
 - Distribute this software as part of a paid product or service.
 - Monetize this software or its derivatives.
-
-## 3. Attribution
+3. ATTRIBUTION
 
 Any redistribution or modification must:
-
 - Preserve the original copyright notice.
 - Credit the original creator.
 - Clearly identify significant modifications.
 - Preserve applicable contributor credits.
-
 The original creator must not be misrepresented or removed from the project's attribution.
 
-## 4. Contributions
+4. CONTRIBUTIONS
 
 Contributors retain copyright ownership of their original contributions.
 
@@ -40,18 +34,16 @@ By submitting a contribution, contributors grant the project maintainer and reci
 
 Contributors confirm that they have the right to submit their contributions.
 
-## 5. Commercial Permission
+5. COMMERCIAL PERMISSION
 
 Commercial use is permitted only with explicit written authorization from the original copyright holder.
 
-## 6. Disclaimer
+6. DISCLAIMER
 
 This software is provided "AS IS", without warranty of any kind. The authors are not liable for damages arising from its use.
 
----
+ORIGINAL PROJECT CREATOR: Ved Kumar Singh
 
-**Original Project Creator:** Ved Kumar Singh
+PROJECT: Android Backup Tool
 
-**Project:** Android Backup Tool
-
-**License:** Custom Non-Commercial Software License
+LICENSE: Custom Non-Commercial Software License
